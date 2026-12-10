@@ -1,0 +1,125 @@
+﻿P13
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day1
+
+
+First (auto recorded, which the participant forgot to submit) entry
+
+
+1. I've read the text and some articles about the author. 
+I've tried to think about the best way to render the opening dialogue and its use of archaic forms ("thee", "thou", "thy", "canst") into Catalan. 
+I've started making way with the opening lines. 
+I've spent some time looking for possible meanings of the term "the Blue", and decided it refers to the Big Blue River in south-western Nebraska; I've tried to give this information to the Catalan reader without too much exposition, and decided to add the phrase "a la riba del Blau" ("to the banks of the Blue", approx.) to convey that it is a river.
+I've continued translating the dialogue, making it sound as dated as possible, and convoluted as well...
+Another tricky term, "Sabbath"... The characters are not Jews, therefore translating it as "sàbat" would  be an error; a Catalan reader would understand the word as referring exclusively to the weekly Jewish festivity; a term equivalent to "Christian Sabbath" would be unwieldy in a dialogue; therefore, I've chosen a quite different term, "the Day of the Lord", instead of using a simple "Sunday", which would've substracted colour to the meaning.
+
+
+2) Online dictionaries (DIEC2, DCVB, diccionaris.com, sinonims iec, thefreedictionary.com, diccionari de sinònims de frases fetes); 
+online search engines; 
+online reference articles about the author and the state of Nebraska.
+
+
+Second entry
+
+
+1) Sorry, I messed up...
+Yesterday, i forgot to submit the diary entry. Now I'm going to reproduce it and submit it. I hope it's alright.
+
+
+To start with, I read the text and a couple of articles about the author.
+
+
+I concentrate on the problem of rendering in a credible manner the stilted and archaic style of the dialogue between father and son. It will be tricky... "thee", "thou", "thy", "canst"... It must be a depiction of the way these particular immigrants spoke. It feels rather strange to me.
+
+
+I start the translation, trying from the first to convey a convoluted and very dated manner of speech. 
+Once the dialogue is through, the rest of the text has a much more modern (or, shall we say, neutral) feel.
+
+
+I keep translating the dialogue.
+
+
+I spend quite some time trying to ascertain the meaning of the reference to "the Blue", and finally decide it is referring to the Big Blue River of South-western Nebraska. To convey that it is a river, I add a mention of its "banks" ("riba"); that will give enough information to the Catalan reader, in an unobtrusive manner.
+
+
+Another tricky term, "Sabbath". The characters are not Jewish (they go to mass), therefore any mention of "sàbat" will mislead the Catalan reader into thinking they are jews. "Christian Sabbath" would be too unwieldy for a dialogue, so I settle on a term, "Dia del Senyor" ("Day of the Lord") with clear Christian connotations, some formality, but an everyday usage; the other option would be to simply use "Sunday", but it would rob the text of a lot of colour.
+
+
+I keep translating the text in my usual manner.
+
+
+2) Online dicionaries (DIEC2; DCVB; thefreedictionary.com; diccionaris.com; termcat.cat; sinonims.iec.cat; Diccionari de Sinònims de Frases Fetes)
+
+
+Online search engines (Google)
+
+
+Online documentation (mainly Wikipedia)
+
+
+Day 2
+
+
+1) While checking yesterday's translation, I decide to research more thoroughly the name "Rachel" (one of the artist to play in Peter's theatre in Prague); the use of "players", "played", "play" is ambiguous, and the references to "singers" and "Liszt" tip the scales towards "musicians" rather than "actors"; therefore, my first impression is that Rachel is a musician or a singer. But the further reference to "a French woman" who "played for weeks" and "played a play" (if she's not Sarah Bernhardt, I'm Viggo Mortensen) makes me realise that "Rachel" could also be a theatre actress; a bit of online research produces a likely candidate, Rachel Félix (1821-1858), just as succesful in her time as La Bernhardt. Therefore, when she is mentioned in the text, I change the verb (from "tocar" to "actuar", i.e. from musician/singer to actress), and decide to use one of the stage names she was known for, in this case "Mademoiselle Rachel". If any reader is curious enough to embark upon  her own research, googling "Mademoiselle Rachel" will lead her directly to the actress in question.
+
+
+Later on, while refining the text, I'll have to pay attention to the evocative description of the theatre environment sorely missed by Peter. 
+
+
+I finish the translation without any relatable problems.
+
+
+Now I will let it rest for the weekend, and start correcting and refining on Monday.
+
+
+2) Online reference material (Wikipedia; enciclopèdia.cat; Google search engine)
+Online dictionaries (same as always)
+
+
+Day 3
+
+
+1) Catastrophe is always waiting round the corner...
+Yerterday I couldn't send the diary because at my usual place of work (my office at the bookstore) there was a problem with our Internet connection, and I did not have access to this link. Hopefully, today it will be solved.
+
+
+Not much to report, anyway. 
+
+
+I read both the original and my translation alternatively, to test how it felt; I corrected a couple of instances in which the term I'd chosen was at odds with another term in the series; and generally, I corrected whatever did not feel right in the translation, not in its meaning, but in its grammatical expression and musical cadence, 
+
+
+2) Sadly, not a single one due to connection failure. The Matrix fell...
+
+
+Day 4
+
+
+1) This time, I concentrate on the translation and the way it sounds, feels and furnishes information. I read it a few times and make some very minor changes. Then I try to uncover more information on a possible way to clarify what a "sod stable" is, besides my initial proposal of "terra crua" ("raw earth"), but I'm afraid I haven't been successful. One possibilty would be "barraca", which includes construction methods akin to "sod houses", but the first impression such a word gives in Catalan is of a place where people live, not of a "stable"; therefore, I keep "estable de terra crua", which implies a method of construction primitive enough, although not necessarily used in Catalonia; the phrase "terra crua", though, I find evocative, and later on there is a mention of "dirt floor" and "dirt wall" I translate as "terra de fang" and "paret de fang", which also gives information about the construction method of the stable. I'll leave it like it is, for the moment. 
+
+
+2) online search engines; online encyclopedias; online dictionaries... the usual suspects.
+
+
+Day 5
+
+
+1) Careful reading of the translation; I decide to add a bit of colour to a phrase "Indeed there were but two things he would not pawn, his pipe and his violin" with "De fet, només hi havia dues coses que [mai de la vida] no empenyoraria, la seva pipa i el seu violí." In brackets, the expression I've added today. It is a somewhat dated expression, or at least very much in use during the time the story was written.
+I decide to change "toc" ("touch") for "do" ("gift"), much more fitting in this context.
+I add "al teatre" to "allà" ("there") to give it a better sense of place in Catalan.
+
+
+I feel reasonably satisfied with my translation.
+
+
+2) online dictionaries

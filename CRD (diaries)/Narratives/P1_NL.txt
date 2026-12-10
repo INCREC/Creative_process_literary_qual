@@ -1,0 +1,263 @@
+﻿P1
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day 1
+
+
+1) i read the text for the first time and thought it was quite challenging because of the old-fashioned dialogue text. i looked up info on the writer and the context in which this story was written, which led to finding out what "blue" could mean
+
+
+i looked up whether ge/gij/uw was accepteble for an older dutch way of speaking ([...], for me it sounds natural)
+
+
+i used deepl as a first draft, but for the dialogue, i changed lots of text. i had a hard time with "sabbat", toyed with the idea to use "de dag des heren", but deemed it too heavy, and went with "op zondag", then changed it to "op de zondag", en then went with just "de zondag", which sounds old-fashioned and regional, which I think works for this text. als things like "lachen om u" instead of "lachen u uit" were added to this effect
+
+
+"low, heavy brow" is typically english idiom, and i tested out various options "lage, zware voorhoofd", which sounds weird, until i have what i have now,
+
+
+"mean" was difficult, because it is both gemeen and gierig, but i went with vrekkig because it's a negative word 
+
+
+i made sure to avoid using too many commas as they hinder the flow
+
+
+"(gij) ouwe leegaard (gij)" for "thou lazy old man" sounds idiomatic to me and is in Van Dale as regional
+
+
+i felt relieved and happy that i decided to go with ge/gij/uw and that i would not avoid old-fashioned words, but that i would make the rest of the text modern enough (joch)
+
+
+i read the dialogues out loud several times
+
+
+i sparred with chat gpt to get feedback about the phrasing, and changed a couple of things based on its remarks
+
+
+i kept in "de Blue" for now, but might change it to "the river", depending on how much realia i want to keep in
+
+
+i need to go home before i go out tonihgt, but plan to mull things over tomorrow and continue
+
+
+
+
+2) deepl: I used deepl for a first draft, and used the internal synonym function to rephrase bits and pieces. I used it primarily for the narrator text: for the dialogue in the beginning it was less useful.
+
+
+wikipedia: background about writer and style, about homesteading in nebraska, looking up what the Blue could be (river)
+
+
+van dale dictionary: meanings and synonyms
+
+
+chatgpt: i used it to brainstorm about possible meanings (Blue, in context meaning of several words), and to have it comment on my draft translation. i didn't take into all its feedback, but it's interesting as a first reader (https://chatgpt.com/share/66e5a0ea-c608-8005-84bf-b30a4c8050ad)
+
+
+synoniemen.net: synonyms
+
+
+my girlfriend, who also studied english and dutch: we talked about several phrases (until I'm gone, the use of ge/gij/uw, the word homestead, the "low, heavy brow")
+
+
+background on ge/gij/uw: 
+https://belned.wordpress.com/2011/07/07/het-gebruik-van-u-gij-ge-jij-en-je-en-tutoyeren-in-vlaanderen-nog-een-hoofdstuk-over-het-belgisch-nederlands/
+
+
+Day 2
+
+
+1) I had planned to go hiking on Sunday, day two of the assignment, so I did. I got up early and while showering, I was loosely thinking about the first line of the text. I wanted to convey an older register, that's why I had selected ge/gij/uw earlier, but I am still not sure of the tone. Then I had a sudden idea to change the "voor(dat) ik dood ben" (until I'm not here) te vervangen door "eer ik dood", which is a bit more old-fashioned.
+
+
+During the day-long hike, I thought about the ge/gij/uw a bit more, considering if I would go with that solution if this were a novel-length text. I really am not sure, and in that case would ask several others' opinions, but in this case, I decided, it is an appropriate way to indicate the time and diction of the place. I decided to keep it.
+
+
+I also thought about the "eer ik dood ben" voor "until I am not here", because it's less ambiguous, but pondering several other constructions, I decided to keep this phrase for now.
+
+
+I had planned to keep my diary in the evening, but fell asleep, so I updated it first thing in the morning on Monday.
+
+
+2) /
+
+
+Day 3
+
+
+1) Similar as before - using deepl and looking for alternatives within the system, and adding my own. afterwards copying to word and revise even more, but this time not aloud. consulted many sources. was distracted now and then, by messages and emails, but fairly focused overall. some considerations:
+
+
+Hij dronk iedere keer als hij lang genoeg uit Antones zicht kon blijven 
+==> Hij dronk, als hij tenminste lang genoeg uit Antones zicht kon blijven 
+==> Hij dronk, voor zover hij lang genoeg uit Antones zicht kon blijven 
+The "whenever" is now implicit, but I liked the construction with "tenminste", then doubted it and changed it to another construction. Might change it back later.
+
+
+ but his touch, he had a touch indeed,
+ ==> difficult construction - "maar zijn toets, (en) hij had wel degelijk een toets" doesnt convey the same idea (although toets has a similar meaning, also according to VD, but it's confusing as a "toets" is also part of a violin in dutch)
+ ==> something with "gevoel", "feeling" is anachronistic (1926-1950 says VD)
+ ==> now "maar hij bezat wel degelijk gevoel, dat had Herr Mikilsdoff, die het orkest leidde, zo gezegd" (with "dat ... zo gezegd" is formal and gives the idea of a direct quote)
+
+
+"en wat uw viool betreft"
+==> I briefly toyed with the idea to use "die jammerplank" (condescending), but it's not really there in the text and too strong
+
+
+
+
+"all the great singers " => men or women, or both?
+
+
+Op een keer kwam er een Franse vrouw die wekenlang speelde / had gespeeld ==> I had "speelde" first, but it sounds a bit weird and therefore I changed it. might change later
+
+
+Thought for some time about the modals in this passage: "... but it seemed to him that she **must be** talking the music of Chopin. And her voice, he thought he **should know** that in the other world.  ... if he **could** touch her arm once, and **have her** stab him so." Also, "en zij hem zo zou neersteken" for "have her stab him so" is not the same, but "en haar hem zo/daarom zou kunnen laten neersteken" is too convoluted in dutch
+
+
+"pretty faces." > "knappe gezichtjes", I'd think, but maybe that's anachronistic. 'snoetjes'? knappe/mooie/aardige snoetjes? "aardige snoetjes"maybe works in an old-fashioned way, but is that wat the narrator wants to convey here? how does the focalization work? is this judgmental? maybe simply "mooie/knappe gezichtjes" or "gezichten" (maybe also men?)
+
+
+looked for other translations of "the Evil One" but stuck with "de Boze"
+looked up a lot:
+wikipedia rokkostuum
+wikipedia rachel https://en.wikipedia.org/wiki/Rachel_F%C3%A9lix ==> decided to use Mademoiselle Rachel instead, for clarity
+https://nl.wikipedia.org/wiki/Marie_d%27Agoult => I decided to keep all foreign titles, to add to the grandeur
+brainstorm with chatpt over "the fire was low"
+van dale checken eerste viool (ben zelf violist geweest)
+wikipedia https://nl.wikipedia.org/wiki/Plaggenhut + https://www.dbnl.org/tekst/hidd004heuv01_01/hidd004heuv01_01_0008.php (zodenschuur for sod stable)
+https://www.dbnl.org/tekst/_bel014187301_01/_bel014187301_01_0160.php (plaggenstal)
+
+
+tired, need sleep
+
+
+2) deepl > rough translation and alternatives
+van dale dictionary
+wikipedia 
+chatgpt - only for explanation and brainstorm, no revision yet: see https://chatgpt.com/share/66e89bd7-3fa4-8005-b054-8ef2448f0631
+dbnl (for specific words)
+
+
+Day 4
+
+
+1) 10:00-11:10
+
+
+first revision:
+* changed " to '
+* vast kunt houden  > kunt vasthouden (based on diction)
+* en hadden er een hofstee betrokken > en hadden daar een hofstee betrokken
+* maar dat maakte weinig uit > maar dat deed er weinig toe
+* op dat vlak  > op werkvlak (work is in the original)
+* die hem deels verlamde en die zijn arm > die hem deels verlamde en zijn arm (for brevity's sake)
+* "Dat waren mooie dagen in het theater." > seems a bit off, the "days" don't fit the night times, maybe "tijden" >  In het theater had hij mooie tijden gekend.
+* Hij kon spelen in die tijd, jazeker, dat kon hij!  > (inversion) In die tijd kon hij spelen, jazeker, dat kon hij! 
+* Hij kon de noten nooit goed lezen > Hij kon nooit goed de noten lezen
+* en hier was niets dan zon, gras en lucht > en hier was er niets dan zon, gras en lucht
+
+
+worked with deeple
+
+
+looked up "kreutzer" on wikipedia https://en.wikipedia.org/wiki/Kreuzer --> will normalize spelling to Austrian spelling
+
+
+he is so careful of his money, > decided to go for an idiomatic phrase (op zijn geld/centen zitten), because it's not fancy at all and fits here
+
+
+not one kreutzer > decided to go from "nog geen kreuzer" to "nog geen rotte kreuzer" (which is to strong) to "nog geen halve kreuzer", which is idiomatically derived from "nog geen (halve) cent"
+
+
+decided to keep the original nound gender (viool = female), even when that is not the practice in modern dutch, and therefore i have to override deepl's default suggestion
+== Hij hield zijn viool een ogenblik onder zijn kin, waar ze zo vaak had gelegen, legde ze toen over zijn knie en brak ze doormidden.
+
+
+looked up via chatgpt whether 'a boot' is a laars or a schoen here. then used the wnt to check the older meanings of "laars", which at the time might  have meant a boot up to the knee... decided to keep "laars" anyway, fits the rural context
+
+
+looked up whether "vergeten" has zijn or hebben as an auxiliary - the wnt says "Uit het behandelde lit. materiaal blijkt tevens dat het gebruik van zijn als hulpww. van den verl. tijd naast hebben, vooral vanaf de 19de eeuw in zwang komt, zonder dat daarbij een beteekenisonderscheid op te merken valt.", so that's what i will choose
+
+
+sent it to my girlfried, who is a writer - only the dutch text, for fluency and to see if it is consistent and if the realia (the Blue, kreuzer, cobs) are clear, then because she asked also the original
+
+
+will reread with her comments tomorrow
+
+
+2) deepl
+Van Dale
+chatgpt (https://chatgpt.com/share/66e9ebb5-a4fc-8005-a9d0-8c7e4dbc9154)
+wikipedia
+wnt (specific meaning of words in 19th century)
+synoniemen.net
+
+
+Day 5
+
+
+1) 16:15-16:50
+
+
+revision by means of remarks by girlfriend:
+
+
+* Ik krijg het zo [snel] koud > added "snel", even though it's not in the original, because the sentence seems naked without it (was my idea as well, but I hesitated)
+* Antone trok zijn versleten pet over zijn lage, zware wenkbrauwen en liep naar buiten. De oude man trok zijn kruk dichter bij het vuur > 2x trok, whereas original has different verbs > sleepte
+* his corn was better tended > i first had "graan", possibly because of the deepl suggestion, but now I realize it's probably "maïs" here, because of the "cobs" further on in the text, and because both "graan" and "tarwe" doesn't make sense. a google image search for "wisconsin corn" confirmed this. relieved I caught this error in time... typical mistake, that actually I know to look out for
+ ==> Zijn maïs was de best verzorgde van de streek en - not happy with phrasing, now "Zijn maïs stond er het mooist van de hele streek 
+ 
+ * He could never read the notes well > Hij kon nooit goed de noten  lezen > remark: Hij kon niet goed noten lezen (of is het door slechte ogen?) > in doubt, but changed to: Hij had nooit goed noten kunnen lezen
+ 
+ * Een tijdlang bleef hij verdwaasd zitten > Een tijdlang bleef de oude man verdwaasd zitten (otherwise confusion with previous he, which refers to the hand)
+ 
+ * Vlakbij hem  hoorde hij het regelmatige ademen  > strike "hem" (superfluous)
+ 
+ * sprak gebroken > prevelde gebroken
+ 
+ hij is een beter mens dan ik, maar soms hard > hij is een beter mens dan ik, maar soms zo hard (the "zo" makes it a bit more idiomatic, at least to my ear)
+ 
+ * and pressed the trigger with his toe > I had kept the word order, and i started doubting because "haalde met zijn teen de trekker over" sounds better, but i won't do it because the original could have had "and with his toe he pressed the trigger" 
+ 
+ I'll let it rest now and reread in the evening.
+ 
+ 
+ 21:40 - 22:10
+ 
+ added a stress mark on "verkopen zál ik ze" based on my reading it out loud - i did not read out the entire text out loud but did vocalise it in my head
+ 
+ zijn tarwe bracht altijd meer op dan dat van alle anderen > zijn tarwe bracht altijd meer op dan dat van de anderen ("all" is not in the original, and the construction is easier)
+ 
+ happy dat i deleted several commas - looks more dutch that way
+ 
+ al kreeg Antone als het op werken aankwam van iedereen zeker genoeg gedaan > al kreeg Antone als het op werken aankwam zeker genoeg van iedereen gedaan (better rhythm)
+ 
+ Hij legde zijn crucifix boven zijn hart en vouwde zijn handen en prevelde gebroken het enige Latijn dat hij ooit had gekend > Hij legde zijn crucifix boven zijn hart,  vouwde zijn handen en prevelde gebroken het enige Latijn dat hij ooit had gekend (more idiomatic in dutch - i remember a text by hemingway we once worked on collectively during an ELV seminar, who also uses and way more than we do in dutch)
+ 
+ een betere man dan zijn vader was geweest > een beter man dan zijn vader was geweest (klinkt formeler, meer deugdzaam op velerlei vlak, hoewel dat natuurlijk door de tekst in vraag wordt gesteld)
+ 
+overal satisfied with the translation. i remember i was worried when i started reading the source text initially, because of the dialogue, but i like the text a lot
+
+
+asked chatgpt for feedback, but that yielded nothing useful anymore
+
+
+Done!
+
+
+2) Van Dale
+wikipedia
+google image search
+synoniemen.net
+google
+chatgpt (asked for general feedback upon completion as well) https://chatgpt.com/share/66eb33fe-af68-8005-9ee2-0e84c5c18846)

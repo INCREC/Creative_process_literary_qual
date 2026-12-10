@@ -1,0 +1,104 @@
+﻿P10
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+
+
+Day 1
+
+
+1) First I struggled with Google Texts, copied the text to word and then felt confident. I then read the whole text, realized I have to make some decisions on how to handle the archaic aspect of the text, which is always difficult to do without overdoing it. It is not the kind of translation I especially like, so I was a bit disappointed. I realize one can make a translation and then ask Chat GPT to make it a bit more archaic, but I feel reluctant to use Chat GPT.
+I pondered on my reluctance, then decided to just start translating, which - as always - made the process fun again.
+I marked everything I’m not sure of yellow, to cut the knots later. Translated a fragment, then decided to let it rest and ripe somewhere in the back of my mind, to take some time to get into the text.
+
+
+2) Online dictionary (Van Dale) English-Dutch and online Oxford Dictionary of English
+
+
+Day 2
+
+
+1) Went back to where I left off yesterday, had let the text ripe in my mind so felt more at home in it today, more confident. Started translating, felt more freedom to make a really idiomatic translation. Did use Deep L occasionally - after I translated a sentence myself, out of curiosity what MT would make of it. Only when I got stuck I used Deep L as a means of getting my own imagination going by offering alternatives, different words or maybe even interpretations. The machine translations are so literal that I unconsciously decided to make my translation even more free than I would normally have done, to take more freedom to make it really Dutch. 
+
+
+At some points I am not yet sure what would be the best translation, I wrote down all alternatives in the text and marked them yellow, in the expectation that in the next round I will intuitively know what will be the best choice. Or that I will have a fresher perspective to decide by thinking what would be the best choice. After thirty years of translation I am convinced that the unconscious will continue to work working on a translation even after I have closed the document.
+
+
+Had more pleasure translating than yesterday.
+
+
+2) •        Online dictionary (Van Dale) English-Dutch and online Oxford Dictionary of English.
+To look up words in order to be sure I have the meaning right, or in order to look if there are other meanings besides the obvious ones. Especially important here, as this text is fairly archaic.
+
+
+
+
+•        Deep L
+I used Deep L in some occasions in order to check my own intuition and to see if the program will give me some new ideas or perspectives.
+
+
+
+
+•        Google
+I used Google for instance to check the theatre in Prague, to look up this comtesse and to look if I could find the specific Dutch equivalent for the box in the theatre, by checking the websites of various theatres in the Netherlands and studying the layout. Also to orient myself on the exact meaning in this context of sod in relation to the shed. Does it refer to the material or to the state of the stead?
+
+
+Day 3
+
+
+1) Making decisions, doing lots of searching on the Internet (The Blue?).
+Reading sentences aloud in order to ‘taste’ them, then making them more readable, making them more natural Dutch. 
+Making the first dialogue more archaic by asking Chat GPT to chance it into 19th century Dutch, and combining that result with the translation I already had.
+Then reading my translation (aloud) without the source text to fully focus on how the Dutch text works. Adjusting the text wherever I got stuck. In this case adjusting mostly meant taking just a little more freedom. And sometimes also adjusting the tenses for the sake of readability and logic in Dutch.
+Searching for alternatives/synonyms if certain Dutch words (like ‘werken’) occur too often or too quickly in succession, where this is not the case in the source text, so the doubling is not intentional.
+
+
+2) Online dictionary (Van Dale) English-Dutch and online Oxford Dictionary of English
+
+
+Online dictionary (Van Dale) for instance to check if ‘losbol’ was already used in the 19th century
+
+
+Chat GPT (to make the text more archaic)
+
+
+Google (mainly to look for the meaning of The Blue in Nebraska)
+
+
+Deep L (as some sort of second opinion to my own translation)
+
+
+Synoniemennet.nl & Het Juiste Woord (paper thesaurus) to look for synonyms for e.g. ‘aan het werk zetten’ as I want to avoid the use of the Dutch word ‘werken’ in two consecutive sentences.
+
+
+Day 4
+
+
+1) I read the text aloud several times and made several changes, mainly based on tone and rhythm and naturalness. Changed a few words because of unwanted resonances, or other aspects that hindered the reading experience.
+Then let the computer (Word) read the text to me, in order to get some more distance to what I wrote down. This way I suddenly heard the word ‘vuur’ three times very close to each other. Changed one ‘vuur’ into ‘vlammen’.
+
+
+2) Word - including the option to read the text aloud.
+
+
+Day 5
+
+
+1) Today I did the final revision. I read the text aloud and tried to make it sound as natural as possible in Dutch. For instance, I changed 'terwijl het zo koud is' into 'met die kou.' And I changed 'Al het Latijn dat hij ooit had geleer' into 'Al het Latijn dat hij machtig was.
+I did not use any tools, just my hearing and my intuition.
+I tried to put myself in Peters shoes and 'feel' the story via him.
+And then I read it once more, trying to put myself in Antones shoes.
+
+
+2) Just my computer and my Word-file with spelling checker.
+
+
+An today I put on some (classical) music, as this sometimes helps to find the right words, to feel nuances.

@@ -1,0 +1,119 @@
+﻿P5
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day 1
+
+
+1) As I had another assignment to finish, I could only start looking at the source text around 16:00. I read the whole text and made some annotations. I underlined several words and sentences in the text that seemed important, either from a stilistic or a narrative point of view:
+e.g. thee/thou shalt not (which pronouns to use: gij/u/ je? - probably 'je', as they're father and son, Sabbath - so they're jewish? might be important
+my son - so, Peter is Antone's father. interesting!
+a likely youth - what might 'likely' mean in this context? it's not 'probably' nor 'likeable' because he's mean --> looked it up in dictionary: must be 'veelbelovend'), 
+his corn was better tended/his wheat always yielded more: that's a nice parallelism
+ay (like Scottish 'aye' - ja?)
+Bohemia - Prague - so that's where they're from
+first: must be first violin (eerste viool), not first as an indication of temporality
+she must be talking the music of Chopin: beautiful metaphore
+a better man than his father had been (o wait, there's a meaningful repetition here)...
+
+
+I also underlined words or sentences which I did not understand fully and which I will need to research tomorrox
+- thou shalt go with me to the Blue to cut wood - what exactly is the Blue? (they are in South-western Nebraska, could it be a toponym? It's a place where they go to cut wood, is it a forest?)
+- smoking gas jets - I know what these look like nowadays, but what were they called in theatres in the 1800s?
+- what exactly is an old sod stable? (because there seem to be horses, too)
+- is a pine box a specific type of box used on a farm or is it just a box made of pine wood?
+
+
+I noted down some words/expressions for which I already had some translation ideas, e.g. the Evil One (de Boze), stupefied (verdwaasd), thrifty (spaarzaam), ay ('o ja')
+
+
+This overall reading of the text is important to me just to get a general feel and to make some basic translation decisions, e.g. this is apparently an old text (1892) but it does feel very modern in theme and wording, so there's no need to use archaic vocabulary, just nothing to modern as well, obviously.
+
+
+I also looked up some information on the writher (Willa Cather). I noticed that apparently at least two of her books have been translated into Dutch, but one of them has gotten very bad reviews on bol.com as far as the translation is concerned ('Lied van de Leeuwerik', translated by 'Onyx Translations', might this be a machine translation? And might this have anything to do with this project? ;)  
+
+
+2) VanDale online dictionary (paid version)
+Google (research engine)
+Wikipedia (looking up info on writer)
+
+
+That's all for now.
+
+
+Day 2
+
+
+1) I made a first (rough) version of my translation (of the whole story) today. During the translation process:
+- I looked up a bunch of words to get the meaning clear (e.g. sod stable, hoaling wood, ...), both in my online dictionary and in Google (Google images in particular for the stable)
+- I checked some factual references e.g. what is a Kreuzer, who (or what) is Rachel (an actor/actress, singer, the name of a play or composition? Spent a long time looking for answers about that last one (must be Rachel Felix, I decided in the end, by googling Rachel and Chopin together). Also spent quite a while trying to find out what 'the Blue was', but I reckon now it's probably the Little Blue River in Nebraska (if the authore were alive, this would be one of the questions I would definitely ask her). Next problem is of course: how should I refer to this river in the Dutch text (just 'de Blue', 'de Blue River', 'de Little Blue River' or maybe just 'de rivier')? For now, I opted for 'de Blue River' (some extra information for the reader, but not too much)
+- I looked for synonyms on synoniemen.net, e.g. for the word dreary: somber, treurig, but maybe also mistroostig, troosteloos?
+- I tried to get a better feel of the overall style of the text and tested the water with respect to the register to be used. Decided it could be quite colloquial, since the characters are poor farmers (albeit with a background in classical music, in the father's case). This also informed the decision to translate the pronouns thee/thou not as 'u' or 'ge' but as the more informal 'je/jou' - I cannot imagine Antone and Peter addressing each other in a formal way. (Even though the more formal 'u' could probably be used during the 1800s between fathers and sons, but it's hardly combinable with the contents of what they are saying - the son is quite rude with the father.)
+- I tried to determine which repetitions are significant in terms of the writer's style (like the repetition of 'a better man than him/me', which is definitely functional in the story), and which repetitions are probably not ('didn't care', 'and... and... and...'), about some of them I am undecided (al the 'remembering'; should I translate this in the same way every time, or can I use both 'herinneren' and 'nog weten'), (same goes for al the 'play' and 'playing', it's very conspicuous, but in Dutch it will maybe become 'too much' - also the two types of 'plays' (spelen/optreden/muziekstuk/toneelstuk) have slightly different meanings in Dutch, so I may need to vary anyway).
+- At the beginning of the text I went very slow, because there were so many factors to take into account. My tempo speeded up towards the end of the text (some decisions had been made, so I could get more into the flow of the text.
+- For the time being, I let several translation options coexist (I worked with remarks and/or slashes / highlights), upon which I will decide on a later time
+- Also jotted down some stuff that I need to research further, e.g. what a 'county' was exactly in the US in de 1800s and whether I should keep the term or translate it with a more generic word ('omgeving', 'in de wijde omtrek', also need to look into how musicians would describe 'insecure bowing' (or ask an actual musician about it). Also: why should Antone pay people to pray for his father's soul, was it a normal practice in those days or has it to do with him committing suicide (maybe not important for the translation, but I would like to know anyway); same goes for the French actress - is it Sarah Bernardt as I read somewhere, and if so, what does the 'changing face' mean exactly - does she perform in a different play each day?
+- I also indicated some sentences where I am not satisfied yet with the phrasing and will have to look for a more idiomatic alternative
+- I also took a break (drinking coffee etc.) but during the break got some fresh ideas and added them in the translation
+ 
+2) '- Google: very important in this stage of the process. As described before, I researched a variety of themes (what is The Blue, what is a county, what is a kreuzer, who/what is Rachel, how do musicians call 'bowing' in Dutch, what exact verb is used for 'putting' the violin under one's chin
+- VanDale online: of course, looked several words up in the dictionary, also for synonyms or related expressions
+- Reverso.net: checked possible translations for word combinations like 'hauling wood' and 'pine box', also for expressions like 'what good is it to you' (this last query was very unsatisfactory, by the way)
+- Wikipedia: for factual information about issues mentioned above, and I also read the Wikipedia page about the short story itself (https://en.wikipedia.org/wiki/Peter_(short_story))
+- Synonyms.net (self explanatory)
+- Taaladvies.net: for questions regarding spelling and/or typography (e.g. is 'Sabbath' spelled with a capital or small letter in Dutch, should titles of plays be written in italics )
+
+
+Day 3
+
+
+1) I haven't worked on the translation today. I just let it simmer.
+I did look up and read an essay about Willa Carter's short story Peter, tough. It surprised me to learn that she was only 19 years old at the time of writing.
+
+
+2) Just googled and found this essay: https://whisperinggums.com/2013/07/05/willa-cather-peter-review/
+
+
+Day 4
+
+
+1) I have gone over the first draft of my translation again and cut some knots.
+I started by rereading the whole text in Dutch, which allowed me already to eliminate some of the alternatives that I had left in my translations between slashes or in the comments.
+I also highlighted some sentences that needed more work because I wasn't satisfied with them yet.
+Then I went back to the English text and started finetuning my translation.
+I tried different alternatives for some translation problems to figure out what would work best. I struggled quite a bit with the register of the text, so I made some adaptations on that level (e.g. I had originally translated 'he drank' as 'hij ging aan de zuip', but now decided that that was too informal after all, so I replaced it with the more neutral 'hij dronk'.
+I pondered some more about the frequent repetitions in the text ('play', 'remember', 'and...and...and...', 'fire') and whether or not I should keep them all in Dutch. I decided against the 'and...and...and' since that's quite common in English texts, just kept it once ('zon en gras en hemel') to convey the endlessness it implies. The repetitions 'play' and 'remembering' do have important meanings in this short story, so I will keep them as much as possible (as for the 'play', though, it has different translations in Dutch according (used as a verb it could be 'spelen'/'acteren'/'opvoeren', used as a noun it could be 'spel', but not for a theatrical play, which is a 'stuk', so I'm not sure I can keep it everywhere.
+As for the musical terminology (bowing etc.) I asked my questions on the Boekvertalers mailing list.
+
+
+2) Synoniemen.net - for synonyms
+Reverso.net: looking for possible translations for expressions like 'for that matter'
+VanDale: looking for synonyms and expressions related to 'working (very hard)', checking the pronunciations of 'plow' en 'bow' (no assonance)
+Googling what exactly a 'county' is/was
+Questions mailed to Boekvertalers mailing list 
+
+
+Day 5
+
+
+1) During the day, I received several answers on my query posted on the 'boekvertalers' mailing list yesterday regarding the musical terminology. Bearing those answers in mind, I opted for final translations regarding the musical terms (hij speelde tweede viool/zijn strijkarm was zo verzwakt dat zijn spel onzeker werd).
+I did a final review of my translation and made some minor changes.
+I also pondered about the great singers and players: would the author have meant 'zangeressen en actrices' or 'zangers en acteurs'? Since it seems to me that Peter refers to 'all the lovely women in the world' and all the examples mentioned afterwards are women (the anecdote about Liszt is, after all, more centered on the Countess d'Agoult), I opted for the former.
+I also improved some formulations and checked that I had preserved the repetitions as much as possible.
+I finally read the whole text (not out loud but saying it in my head) and finally uploaded it (upon which I immediately made some last final adjustments :)
+
+
+2) The book 'Met zoveel woorden' by Riks Schutz and Ludo Parmentier, to look up some expressions pertaining to 'hard work' , 'a lot of children', etc.
+Van Dale online dictionary
+Boekvertalers mailing list
+Reverso.net 
+Syoniemen.net
+Google

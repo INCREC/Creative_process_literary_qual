@@ -1,0 +1,57 @@
+﻿P9
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day 1
+
+
+1) I started by reading, as I always do. Then I tried to find some information about the author, to have some background, especially because I had never heard of Willa Cather. Her Wikipedia-page was most illuminating. This story was written when she was 19 years or so, at a very young age: I keep that in mind as a translator - this was written by a very young person. However wise and moving the story is, some of the youthfulness must ring through. Then to the next itself. It starts with a dialogue, in an almost archaic language. How archaic can you make it in Dutch? The 'thous' you could translate als 'gij', but that would be too much. The polite form of address 'u' will do nicely, the more so because nobody will use that anymore, from child to parent, let alone from parent to child. I might even give the word a capital, but I leave that to a later stage. I always look up a lot of words, on line or in my trusty Van Dale  Groot Woordenboek Engels Nederlands (4de editie, 2008), especially if they look familiar, especially if I think that I know them. In this tekst for instance: 'bow' (in the target language: is it normal to say 'stok' or should it really be 'strijkstok'?; 'to-morrow' (how archaic is this?); 'to take up a homestead'; 'corn'; 'wheat'; 'a stroke of paralysis';  'earn his bread', in the target language: 'zijn brood op de plank verdienen' or 'zijn kostje' (because 'the bread on the shelf' will give too literal a meaning?); 'gas jets' ('burners' or 'lamps'?); 'sod'; 'pine box': maybe I have to add 'gewone' to 'grenen kist' because a coffin in Dutch is also a 'kist', een 'doodskist'. Enough to chew on during the night! When I'm translating I usually put a translation problem in my head. Sometimes I dream the solution.
+
+
+2) paper dictionary (Engels-Nederlands and Nederlands-Engels)
+google, to see how a specific word is used, in practice
+on-line dictionaries
+wikipedia
+
+
+Day 2
+
+
+1) I always start with a quick translated version of the text at hand - that was yesterday. Today I continued thinking about some of the left-over problems from yesterday. Over breakfast, talking to my wife about the text and the experiment, I found a possible solution for the 'pine box'-problem: I could make that into a 'krat', a crate, to avoid the repetition of 'kist'. The 2 things should be decidedly different, I think. Another problem I forgot to mention was 'the Blue', probably the colloquial name for the Blue River, which I found being called 'the Blue' on this site: https://history.nebraska.gov/publications_section/blue-rivers/ (“There are a good many settlers along the Blue, already. A score or more of families have gone there this spring; several of them, those who had started for the mountains, but who found sufficient attractions on our beautiful western prairies and groves, to cause them to abandon the prospect of a life of never-ending toil among the wilds of the gold-digging regions for the more bountiful prospect of ease, comfort and wealth near the Blue River. We advise every immigrant to seek a home upon that stream, and after a year or two, if he is not content to remain, we will acknowledge ourselves sadly mistaken [in] our estimate of the value of the country.” (september 2005). So, if it is just called 'the Blue,' I might as well translate it: 'de Blauwe', with the same familiarity it has in American ears. (I also forgot to mention that I looked up the proper Dutch word for the 'touch' of the violin player - 'touché' or 'toucher': apparently both are possible). On reading the translation again this evening I decided in favor of 'of brood op de plank', a little bit closer to the original than 'kostje', maybe. Other changes I made: 'He had gone into the theatre very young, at first I had him join 'the orchestra' at a very young age, but I realized later that the orchestra was accompanying theatrical plays, so 'the theatre' ('de schouwburg') made sense. I already knew that yesterday evening, but forgot to change it. 'Those were great days': at first I had 'dat waren schitterende tijden', I changed it into 'Dat waren nog eens mooie tijden', somewhat more colloquial, which is called for here, I think., as the addition of 'wel' in 'die herinnerde hij zich nog wel' (for 'that he remembered'). I changed 'dwaze kerel' into 'rare kerel' (for 'foolish fellow'), because it's more colloquial, and it comes nearer to an alliteration. And that is what it is in the original, after all ('vreemd figuur' of 'vreemde vent' might also do. I checked a word I forgot to check yesterday, 'muzzle', assuming it to be 'de loop van het geweer'. I now found out a beautiful ancient word for this 'vuurmond' will also do, de 'tromp'. 
+
+
+2) same as yesterday
+
+
+Day 3
+
+
+1) The biggest change today had to do with the outdated spelling of tomorrow, to-morrow with a hyphen. I felt I had to honor that somehow, and originally came up with 'in de morgenstond', which is way too much, and not entirely correct, because it only refers to the first part of the day. Then suddenly from the back of my mind, I remembered or seemed to remember the phrase 'te morgen', quite literally 'to morrow'.  And right I was: on checking the internet I found it in two poems by slightly outdated poets, Geerten Gossaert (Dutch) and Guido Gezelle (Flemish). Small changes: I changed 'oude' into 'ouwe, to make it a tad more colloquial. I added 'eigen' (his own, peculiar) to 'toucher', and changed 'had hij' into 'had-ie', to make it more colloquial, but also a kind reference to Dutch literature from the late 19th, early 20th century in which this story was written. Multatuli and Nescio use it a lot. It also makes it more into the proud, fond memory that it is for Peter. I also changed 'onbeholpen', for 'brokenly', into 'gebrekkig',  because that is the mot juste here, I think. 
+
+
+2) same as yesterday  
+ 
+Day 4
+
+
+1) No work today, just that I forget to mention yesterday that I have to choose between 'temorgen' (Gossaert)  or 'te morgen' (Gezelle). To be continued.
+
+
+2) none
+
+
+Day 5
+
+
+1) Today was the day of the 'final' revision. (If I have to treat this like a normal, professional assignment I would now wait for the input of the editor or reader of the publisher - a translator's work is never done.)  I ended up choosing the Gossaert version of 'temorgen', and made some other minor changes, mainly in the colloquial tone and fluidity of the translation, for instance 'En die stem van haar, hij had gedacht' instead of 'En haar stem, hij dacht'. En the 'Sadelacks' I turned into the 'Sadelackjes', which is a very Dutch way of saying such things (especially when it is about children). 
+
+
+2) same as the days before yesterday

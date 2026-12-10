@@ -1,0 +1,145 @@
+﻿P16
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day 1
+
+
+1) I started by reading the original in full. I always do this before starting a translation regardless of the length of the text, because I find it important to know in advance where the text is going, if a word or concept will be important or included in a specific way later on, etc. I then went straight to establish the context, that means framing the text in the space and time where it is supposed to take place and noting any particularities like: are the characters foreigners, do they have a dialect or anything else that should be reflected somehow in their speech, etc. For instance here we have a text from 1892 with characters who are in rural Nebraska and use the forms thou, thee; they are foreigners but it does not really show in their speech... With this, I then went onto thinking how I could express that time distance in an equivalent way in Catalan, I decided not to mark the speech in any way (like with dialect or dated expressions no longer in use), but I did decide it was important that the son addressed his father using the formal pronoun and verb declination he would have used at the time (vós) -- this makes sense to create a "natural recreation" of what the original would have been if written in Catalan and also mirrors in a way the pronouns used in English. I also made a point of including genuine popular expressions and phrasings in Catalan when possible, as it suited the general tone of the original. 
+As I was reading for the first time, I came up on the go with translations of specific phrases and expressions, and noted them down straight away in a new document. I then started translating normally, I already adjust the punctuation to the target language as I go. On this first translation, as I always do, I have come up with different options for the same sentence, word, etc. I have included them all in this translation, one next to the other in the sentence, and I have marked my preferred ones and the ones I don't really intend to use (I do this with bold font, underlining, parentheses...). Some of them I've discarded straight away once I've read them in the finished sentence. I've also marked with colours those instances in which a word was repeated very close to one another or in which chosing a specific option would result in some sort of unintended rhyme or cacophony. This helps me a lot because, although I might not use or intend to use a specific option in one sentence, it then fits perfectly another one that comes up later; it is very useful to have this in front of my eyes as well as in my head (actually writing it down makes it more present in my mind). So, as I went, I sometimes went back and deleted an option from one sentence because I decided to use it in another one, or because it clashed with another word or phrasing that I simply had to use right afterwards or later on in the text. I have used some online dictionaries (monolingual/bilingual/synonims) to get different options for some terms and choose the one that fit best. 
+Having set my time/space before translating also helps me see if a word might have a different meaning than it usually has because its usage in a specific time or place was different. I've had no issues with that in this specific text, but still I've done some research to verify what would constitute a homestead back then in Nebraska, and what would be the religion of a person from Bohemia and so on what day they would  celebrate Sabbath. For that I've used search engines and checked different sources, I've also used online encyclopedias. 
+I worked on two different timeframes to allow the text to breathe a bit, I have left a couple of notes as comments on the text for a couple of points in which I felt none of my solutions were quite what I'd like them to be or for things that I want to double check later on or at the end. For example, on the translation of "see to it thou art up early" I've left a comment quoting the original sentence and noting that I want to double check how "threatening" that should come accross in Catalan.
+I've also sent a message to a native English speaker to check on how he interprets "low heavy brow", as it can convey several different nuances that are to be expressed differently in Catalan; I've explained my own interpretation of it and asked for verification (I'll wait and come back to that another day).
+I have also checked a specific punctuation convention and the convention on the plural of surnames using a specific online database. These are things that I've checked a million times but I still check them again with every new translation.
+
+
+2) 
+1. Synonyms dictionary in target language + 2 different bilingual dictionnaries English-Catalan
+2. Monolingual dictionary in target language
+3. Bilingual dictionary Spanish-Catalan + monolingual dictionary in Catalan
+4. Bilingual dictionary English-Spanish
+
+
+1 to 4 are all to get different options of a term in the target language or to check its accuracy in context, not so much to check the meaning of a word in the original language (I did not need to check any meaning today, for instance).
+
+
+5. Search engine + articles
+6. 2 online encyclopedias
+
+
+I use these to cross-check facts that might affect the translation of some terms and to make sure that the final text makes factual sense. In this process I sometimes get a Wikipedia result that I don't take as a valid source but that does work as a lead to get to the final solution (for instance it might include a concept that helps me redefine my search).
+
+
+7. A friend who is a native English speaker and teacher and has quite a vast literary background.
+
+
+
+
+
+
+Day 2
+
+
+1) In the break since my last working session I received a reply from a native speaker I had consulted on the nuances of a word and which one best fit this specific text, I also happened to find that very word used with a different nuance in a book I'm reading; both inputs confirmed my initial idea, so I started today's session by going back to that word from the previous session and edit the text according to my final decision. That also led me to revisit the use of the word "crows", which I'd marked, and to ask the same person and do a little research to make sure I was not facing a dated idiom. 
+With that cleared I followed my usual process: I translated providing different options for some of the words/phrases and marking with different fonts and colours my preferences for what will be the final version and any place where there is a repetition or cacophony. Today I found that I was very fluent in my production of synonims and especially idioms and phrasings in the target language which sounded very natural and fit very nicely the original text, so in terms of the actual writing I worked faster and more fluently than on Day 1. I also casually went back on some phrases from Day 1 and added new options, deleted some words or marked a preference where last day I'd been undecided. 
+Today I did a lot of visualising because I was dealing with Peter's memories from his days in the theatre. I had to imagine and even search images from old theatres to find the best way to describe everything and make sure that I was selecting the correct vocabulary and also phrasing the translation so that it was accurate but at the same time evocative as Peter's train of thought is, in a way in which the reader could easily imagine the scene. This being a very short text, I'll probably have some friend/relative read at least this part and ask them what they imagine when reading the scene. I found that the translation of "footlights" prompts a dangerous ambigüity in Catalan, especially in nowadays speech (it translates as "bateria", which also means "battery" and "drums"), so I had to rephrase a little bit around it to make it clear (I'll revisit that later on).
+Today, more than other days, I've encountered points (praticularly those which required further contextual research) in which I could not proceed with that particular sentence or phrase but I was coming up with good options for whatever came afterwards, in these cases I've gone on and then come back. I've also had several instances in which a good solution for something I'd already written earlier came up out of nowhere when I was working on another part.
+At several times I've physically distanced myself from the computer and done some routine action like drinking some water, washing my face or clearing something in the kitchen or the living-room. This usually helps me "breathe", declutter my head and unblock points where I might be stuck.
+Today I invested quite some time in doing research about "Rachel" and "sod stables/houses" primarily (these were unknown to me) and also about Liszt and the countess (just to check that the timing made sense).
+Today's main issue was having to do quite a lot of research, I
+
+
+2) 1. Google + Wikipedia: I needed to research some famous characters and ancient constructions built by the pioneers and today I found that out of all the initial search results it was mainly Wikipedia that pointed me in the right direction. I also checked several articles and blogs.
+
+
+2. Monolingual dictionaries and Catalan-Spanish dictionaries: DIEC, Optimot
+3. English-Catalan dictionaries + synonyms dictionary: diccionari.cat (Enciclopèdia Catalana), Diccionari de Xavier Pàmies (especifically created as a complement to the previous one, https://diccxpamies.xarxa.cat/)and Diccionari de sinònims Albert Jané
+
+
+I've used 2 & 3 to obtain a wider variety of options for translating given terms or phrasings, I've also used DIEC to make sure some words included the specific nuance I needed (when facing partial synonyms, for instance).
+
+
+4. Wordreference (English-Spanish): I've used this tool in instances in which, having used all else, I felt I was missing some other option that I might get to by exploring extra translations in Spanish that I might be overlooking. Sometimes Spanish works well as a bridge between English and Catalan because it makes you look at a word from another perspective, or just because it has a very obvious translation that is more obscure in Catalan. I've also used it today to check "sod stable/house" in the forums, which eventually took me to Wikipedia and then articles an most importantly images, which helped me find the correct translation in Catalan.
+
+
+All tools were used online. 
+
+
+Day 3
+
+
+1) I started today's session by making a note at the beginning of the draft translation indicating that upon reviewing it to make final decisions and produce the final version I have to check the alternation of the simple and periphrastic past (for example: anà - va anar); I like to combine this as a creative/stylistic option and it works very well in texts of the same period as PETER. I also added an option for a sentence I'd translated in the previous session, I actually had written down this option when first reading the text but had forgotten to add it to the body of the translation when working yesterday. I then proceeded to translate as usual: providing different options and marking any preferences. Today I had more marked preferences than other days. I also went back over some sentences and directly made a final decision and deleted the unwanted options. This I did with sentences from today but also with some previous ones. The translation of the final sentence of the text, which repeats an expression from the beginning of the story (Antone being a better man than his father) made me make a final decision on how to translate it in the first instance: the final sentence called for one option and the need for one phrasing to echo the other solved the issue of what option to choose in the first case. It is worth noting that the appearance of the word "thrifty" at the end made me search through the text because I was sure it had already been used to describe Antone and I wanted to match both translations, I then realised that it had not appeared and that I had in fact read it somewhere else and had been thinking of how I'd translate it into Catalan. It also struck me as sarcastic and as very evocative of Antone's character, so it made me go back to the description of Antone's doing to see if it all matched the same vibe.
+Today I had to use search engines and online encyclopedias to verify that kreuzers were actually coins and how to spell it in Catalan, I already supposed it would be Germanised and I had correctly assumed it would be capitalised because I recently had to include a german noun in another translation.
+
+
+2) 1. Complementary ilingual dictionaries English-Catalan: enciclopedia.cat + diccxpamies.xarxa.cat
+2. Monolingual catalan dictionary + synonyms dictionary: DIEC + sinonims.iec.cat
+
+
+1-2 were used to obtain different translation options for different words
+
+
+3. Optimot +  Ésadir (https://www.esadir.cat/) : these were used to check whether it was best to use "ser" or "estar" in a specific phrasing.
+
+
+4. Google + Wikipedia + enciclopedia.cat: these were used to verify the meaning/spelling of "kreuzer". I first used Wikipedia to see if there were different spelling options in English and then see how it was spelled in German, I then went onto the Enciclopèdia Catalana to verify whether it appeared there in the German spelling as I suspected
+
+
+Day 4
+
+
+1) Today's session consisted in going over the complete draft and select my final options for the translation thus leaving a "clean" text. After finishing yesterday's work, I happened to talk to a colleague who told me about a show on rural constructions with natural materials, so we discussed the sod stable that appears in the text and of how I'd solved the fact that "dirt" and "floor" both translate as "terra" into Catalan. She agreed with my solution but, regardless of that, I find it very useful to comment my thought process aloud to someone else when solving translation issues, I don't necessarily need to put it as a question or for the other person to reply, just explaining it to someone else helps unblocking things. If I do ask for an opinion, 9 times out of 10 I don't go for the solution they give me, but the conversation helps me get new perspectives and get to the solution I really want. Today for instance I also discussed with another colleague the ambiguity generated by the coincidence in one sentence of "corn" and "wheat": because of how it's phrased and of the fact that the translation for these words can be very similar, many options led to ambiguity; I messaged a colleague explaining the problem and how I was planning to solve it and that already helped me decide, just thinking about it in an "explanatory mode" and seeing it written on a different device and in a different context.
+I spent some time researching what the Blue was exactly, I dug into Cather's inspiration to write the story and that led me to see where she'd grown and what geographical references would match this one. I decided to omit the name "Blue" and instead mention "the river" to make sure the reader follows easily. In a similar way I chose my final translation of "homestead" so that the reader can easily form a mental image while reading fluently.
+The bulk of today's work was reading through the text, sometimes going back many times, and selecting my final options where I'd left more than one. In several cases I ended up chosing those which were not marked as preferred options, this normally is because when read in the whole context with the other final options I realise the tone maybe is not the best after all, or I've already used a word just before or after, or a reference becomes unclear. After going over a bit of text a couple of times, I then also read it aloud to check for rhymes or cacophonies and adjust if needed.
+In this process, whenever possible, I try to introduce/keep genuine expressions in Catalan; in the case of this text from the 1800s, I've tried introducing things like "peti qui peti, "bon vent", "marrec", "menava", "esgarip". These are all recources that introduce colour and flavour, and the idea of a speech that is maybe a bit "older". 
+I've also modified slightly some phrasings from the original, for example, where Cather says "all the great singers..." I've used "the greatest singers...". The notion the Catalan reader gets is the same, but the resulting phrasing is much more natural, almost idiomatic.
+I've also been mindful to keep or introduce some repeated words or mirroring structures, because either the author did so (for example the repetition of the word "remember") or because mirroring transmits both a natural resource in Catalan and the tone of the story (for instance, where Cather says "He did not want to cut wood tomorrow, it would be Sunday, and he wanted to go to mass", I used what roughly translates as "And he did not want to cut wood the following day, the following day would be Sunday and he wanted to go to mass". This mirroring structure with "the following day" and the verb "want" is very natural in Catalan and gives an air of "stubborn child" which fits Peter very well.
+I decided to rephrase some words ensure understanding where the technical translation would be difficult to understant or lead to ambiguity (for instance, "footlights" became roughly "the lights on the stage" because the literal translation "battery" was problematic).
+On a final reading out loud I tried to spot any repetition, spelling mistake, etc. I might have overlooked and also tried to introduce any pet word that might be needed to reproduce naturalness/orality in Catalan. I could also spot places where I could use translations that added a plus to the text, for instance I could use the word "compassat" which is a musical term (relevant to Peter) but would be used in this context when talking about the breathing of the horses.
+
+
+2) 1. Monolingual dictionary + synonyms dictionary: DIEC + sinonims.iec.cat 
+
+
+Used to double check the nuances of certain words chosen.
+
+
+2. Complementary bilingual dictionaries English-Catalan: diccionari.cat + diccxpamies.xarxa.cat
+
+
+Also used to double check the nuances of different translation options and so select one or the other.
+
+
+3. Optimot: to check the format rules that apply to titles of musical compositions.
+
+
+4. Google + Wikipedia + Maps + different websites and articles found about Willa Cather's life: to check what "the Blue" refers to.
+
+
+1-4 were all used online.
+
+
+5. Two translator colleagues: to discuss with them the options I'd chosen in two cases of ambiguity. We talked over the phone and also via text.
+
+
+Day 5
+
+
+1) My last session has been solely devoted to a last reading of the whole text. I've first read it in silence, creating the images of the story in my head and absorving the tone/atmosphere. In this first reading I changed a sentence ("See to it thou art up early" - "Procureu llevar-vos d'hora" -> "Ja podeu procurar llevar-vos d'hora") because having allowed the text to rest and reading it again I found that this option reflected orality + Antone's tone much better. I also made to minor alterations in the bit where Peter remembers the French lady: I rephrased "Ara no es recordava de com es deia" to "ara no recordava com es deia" to make all instances of the verb remember non-reflexive + to get rid of a possible cacophony with the repetition of "es"; I also changed "El que més en recordava era la veu" for "Sobretot, en recordava la veu", this lightens the text, avoids repetitions, introduces variation and is very idiomatic. I also resolved one phrasing that I'd left to review with a fresh mind and just as I read came up with a natural phrasing that also avoided repeating a demonstrative ("que l'apunyalés igual que a l'altre" instead of something like "que l'apunyalés d'aquella manera/com a aquell altre...). I also verified whether I wanted to use "ser" or "estar" in "les dones no són fetes". I checked spelling and punctuation. 
+I then did a final reading out loud to make sure everything flows correctly. 
+At this stage I always try as much as possible not to go back to the original. Today, for instance, I did go back to it just to check names were spelled correctly.
+
+
+2) 1. DIEC: to verify the use of capitals in "lluna".
+2. Optimot: to check whether a diacritic accent was kept (they changed the norm a few years ago).
+
+
+Both were used online.

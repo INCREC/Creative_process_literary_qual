@@ -1,0 +1,148 @@
+﻿P18
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day 1
+
+
+1) I started reading the text. It's not something that I always do. Here the text was short and I had the time. What I do more and more often is to try and find the book I have to translate as an audiobook and listen to it while I cook, saw or garden. I sometimes start translating when I'm only halfway through the audiobook, which then I finish while I translate.
+Two thinks surprised me particularly when I started reading "Peter". First of all, it sounded much like the book I was listening to as an audiobook, and even the character, Peter, ringed a bell. At present, I'm listening to [name of the book] by [name of the author], which I'll be translating as of next week. I checked the author at the end of “Peter” and couldn't believe the coincidence, particularly when just before my holidays I finished translating [name of the book]. I hope this will not interfere in your research.
+The second thing that struck me was the use of archaic pronouns (thou, thee) and verb forms (art, canst) amongst characters that I had readily identified (through previous knowledge of the author and her work) as settlers immigrating (intuitively) from either Russia or Bohemia (I hadn’t finished reading “Peter” yet). I was rather puzzled.
+I finished reading and did some research on why Bohemian settlers arrived only five years earlier would use such archaic pronouns and verb forms, which is very unlikely that they had heard from anyone in the 19th century in Nebraska, which is where I assume they had learned to speak English... If they spoke English, of course, because it was also rather unlikely that father and son would speak a foreign language at home. Here I asked ChatGTP and got a hint: “several writers from the late 19th and early 20th centuries used archaic language or altered English to create a specific atmosphere or to evoke particular cultural, historical, or emotional effects in their works”. The hypothesis sounded plausible, as I myself have done that (trying to create an atmosphere or to convey certain social or educational features or circumstances through the way the characters speak) when translating [names of authors and books]. I knew about that “altered” English ([name] is a master in using features of colloquial language and altering the spelling to suit the phonetics of oral speech and dialect), but didn’t know about the use of archaic language as a literary device to achieve a particular effect. ChatGTP gave me some examples that I checked: Moby-Dick’s captain indeed uses the same pronouns and verb forms, probably as a sign of respect (Project Gutenberg). 
+As such an activity is very time-consuming and I couldn't linger much longer checking, I went back to my previous hypothesis: those foreign characters couldn’t have learned such English from anyone, and father and son were NOT speaking English, and concluded that the use of such pronouns and verbs was a mere literary device to make a difference between their way of speaking and the narrator’s. So, I decided I would try and find a way to achieve the same effect with a device that, if possible, conveyed some slight connotation of old or very formal language. For the moment, I have decided to use what we call the “full forms of pronouns” instead of the “reinforced” ones (“vos” instead of “us”, "me” instead of "em" and “ne” instead of “en” (“Ja vos ho he dit la mar de vegades. No. No vos el vendreu fins que jo seré mort.”, “Però me fan falta diners; ¿quin servei vos fa aquest violí tronat?”, “¿Que no ne tallo, jo, de fusta, el diumenge?”), and some phrases that create a slight feeling of strangeness (“la mar de” in the first sentence). I’ll probably come back to adjust or rework this at some point.
+I had to research properly what it implied exactly to “take up a homestead”. Once documented (OED+web) and understood, I decided to paraphrase in order to give the reader as much information as possible of such historical reality without adding a footnote (which I try to avoid systematically).  So, for the moment, the idea is conveyed like this: "s’havien establert en un dels terrenys que el govern concedia als colons per fer-hi vida”. I’ll rework that “per fer-hi vida”, which is just a working translation to be reviewed.
+It’s the second time that I start a short narrative by Willa Cather and find it difficult to translate. Not to understand, but to translate. This sentence “Antone pulled his ragged cap down over his low heavy brow, and went out” translated rather literally or directly feels very awkward in Catalan. I have found myself pulling with both hands an imaginary cap over my head to try and figure out how we'd put it. Not found a totally satisfactory translation yet. Not for the "low heavy brow” either. I can quite see the image/connotation, but haven't really found what I need.
+The paragraph starting “Five years” is again a difficult one to render. I find it full of meaning, and my Catalan version tends to get long to convey all I see. Needs a proper rework.
+Well, I also had to properly research Sabbath to determine wether it might be the Jewish Sabbath or the Catholic Sabbath, Sunday, when you attend mass, but soon I remembered that the old man wanted to go to church that day, so I translated it as “diumenge”. 
+Hope it's not too long...
+
+
+2) OED (homestead)
+Google search engine (Homestead Act, Sabbath, Bohemia)
+National Archives (https://www.archives.gov/education/lessons/homestead-act#background): Homestead Act
+Diccionari anglès-català d'Enciclopèdia
+DIEC (sàbat, pioner/colon)
+Project Gutenberg (authors using archaic forms)
+ChatGTP (archaic English and territorial organization of Nebraska in the 1860-1870s, to know whether there were established "counties" at the time or not)
+Wikipedia (History of Nebraska)
+Enciclopèdia catalana (General info on Bohemia) 
+TRADOS own literary memory (fiddle, to see if I had always traslated as "violí" or had ever come across a more specific translation)
+
+
+Day 2
+
+
+1) Today I have continued where I left it yesterday but as soon as I read “was a better man than...,” which is always difficult to translate because of all the meaning it contains, I found a solution for this which I thought would also work (or even work better) to solve a sentence I did yesterday. For “would do well” (talking about Antone), yesterday I provisionally translated “se’n sortiria”, waiting for something better to come up maybe when I revised or proof-read the whole translation. Today something better came up and I changed it to “seria un home de profit”. Now I still don’t like much my solution for “a better man” (“home de més vàlua”), but I'll leave it hoping that something better will come up at some point.
+I’ve found myself looking away from the screen and through the window several times, which I always do when I get stuck and try to find a working solution. It happened to me with "his bowing was uncertain”, as I get the idea but I can’t possibly go literal. I’ll probably rework this, but for the moment the solution found would do. The same happened with "but his touch, he had a touch indeed” or “talking the music of Chopin”, for example.
+Getting used to the tone. I find more and more instances of slightly informal or conversational language. I’ll need to check at the end of the translation that I have properly gotten the tone. However, I’m quite sure to have been reproducing the tone quite successfully so far: syntactic dislocations (“Of Peter no one knew much”), which I’m translating literally because Catalan is very prone and well suited to dislocations, colloquial expressions (“ay”), for which I’ve found solutions easily, and even anacoluthon (“but his touch, he had a touch indeed, so Herr Mikilsdoff, who led the orchestra, had said”), which I translate literally but with different punctuation.
+Difficult decision to make when I got to: “He had seen all the lovely women in the world there, all the great singers and the great players.” In Catalan, after saying “lovely women”, when I come to the singers and players, if I have to include both men and women I’ll have to say “les dones més boniques i els grans cantants i intèrprets”, where a strange contrast is created between “les” and “els”, a contrast only due to the fact that the first part of the sentence has discriminated women from the whole of human beings and then that “els" seems to not include them any more (nothing to do with modern ideology of inclusive language and the alleged evilness of the masculine being also the generic in so many languages and such ideas). In fact, my intuition and the rest of the story seem to tell me that those “singers” were probably women also in the writer’s head, but we can’t be sure. For the moment I’ve tried to build a sort of a bridge by translating “singers” using two terms, one for men and one for women: “A l’òpera havia vist les dones més boniques del món, els grans cantants i cantatrius i els intèrprets més reputats." In fact, as I write this and realize how awkard that solution is, I come up with what I feel will be a final solution: using “opera voices” instead of “singers”. "les dones més boniques del món, les grans veus de l'òpera i els intèrprets més reputats". Sounds pretty good, now! Well, might need to add a verb, because it's strange to “see voices”, but I’ll consider that later on. Oh, and avoid the repetition of “opera”. In fact, delete “opera” altogether at the beginning, as it’s not in the original, though Catalan demands some sort of introduction for that sentence. Maybe “Allà” will be enough.
+As I was translating Peter’s memories I realized I would have to think well what verb tenses I used. Catalan has more past tenses than English and those which are "equivalent”, to put it this way, are not used exactly in the same contexts. In my experience, though, adjusting the tenses is something I'll do at the very end, when I can read the whole passage at once just concentrating on that. At this stage there is far too much noise in my text to be able to do that well and efficiently.
+Had to do quite a lot of research on Mademoiselle Rachel and the episode of the lilies. In fact, I wanted to read about this precisely to determine what verb tense would be best to use, as it’s not the same "va llançar lliris”, where all the lilies are droped at once, or “llançava lliris”, where lilies fall more than once onto the stage. I couldn’t find the story. So, I'll have to deal with ambigüity and just make a decision.
+Rachel will probably bé Mademoiselle Rachel and Liszt will be Franz Liszt because otherwise in Catalan the whole thing would be very abrupt, particularly “quan hi va actuar Rachel”. Would be less abrupt with Liszt, maybe because he is a well known character. I also have a feeling that adding Mademoiselle may give the reader more information about the lady, particularly that she was French.
+I also had to do quite a lot of research on parts of the stage to find out “footlights” in Catalan. Ended up finding a document I intend to keep as it has almost everything (except from the footlights!!, but anyway): https://www.itacaeolia.cat/la-nomenclatura-de-lescenari-per-david-pint%C3%B3
+
+
+2) OED
+Dictionary EN-CA
+DIEC
+Thesaurus CA
+Termcat
+Optimot 
+Espinal: thesaurus of sayings (to find a synonym “home de profit”, particularly)
+Google search
+Wikipedia
+Enciclopèdia Catalana
+ChatGPT to see if she had any idea about Liszt and the lilies.
+
+
+Day 3
+
+
+1) Today I started early but had to stop unexpectedly to take my mother to the doctor’s. I write this diary eight hours later. (She’ll be fine.) However, as I take notes while I translate, I think I’ll be able to retrace the process today. 
+As I started, I read the last sentence I translated yesterday (for context) and changed a word, the one translating ‘foolish‘. ‘Foolish‘ is never easy to translate. First I had something closer to ‘disorderly, wanton, debauched‘, and I changed it to something in the line of ‘stupid, light-headed‘. Always difficult, that one. Will probably change my mind again later on to find something more suitable (well, which I consider more suitable...).
+I translated rather easily, today. The only difficulty could have been the ‘sod stable’, but I was familiar with the ‘sod’ buildings because I had come across these type of constructions while translating [name]. So, I checked the solutions I had used previously in my translation memory but in this context I was not convinced the solution I gave then would work now. So, went back to Google to see images of the thing and did some research in Termcat (multilingual terminological data base for Catalan). The fact that this way of building a house or a barn is unknown to my reader implies that the translation will hardly ever be univocal: depending on the context of every novel or piece you will need to give more or les information for the reader to ‘visualize’ the thing. In this case, as later on Peter leans his back against the ‘dirt wall’, it was important to stress the fact that the building was made with turf (in my previous context the prevailing image was that of a semi-buried house, so my solution stressed that particular circumstance). In this case, Termcat provided quite a plausible solution: 'pans d’herba’. So, for the moment I translated “un estable fet de pans d’herba”. However, I’m aware that this is probably still not enough for my reader to 'see', the thing. So I'll probably consider adding some brief extra information to better describe the idea. I’ll see how.
+The image of the wind sweeping over the snow has had me considering several options. One would translate as 'combing the snow', the other 'running flat on the snow', but I'm still not decided. Translating literally doesn't work in Catalan, and although in English is quite common to see the wind 'sweeping over things', the translation is never straightforward. 
+While waiting at the doctor’s while my mum was being taken care of, my wandering thoughts went back to that 'opera voices' I happily found yesterday, and realised that earlier on I had translated Peter's ‘theater’ as ‘opera house’ (as he was a violinist, the word ‘theater’ had taken me straight to an opera house). I considered the whole context and thought I may want to change that ‘opera house’ back to simply ‘theater’, as one of the ‘stars’ was actually simply an actress, not a singer. Well, I’ll have to do some extra research on that and make a decision, although I had already done and had found out that in Prague there were two big 'theaters' particularly devoted to opera. Anyway, more research will have to be done. 
+I think that’s all for today.
+
+
+2) Termcat
+Google: web search
+Dictionary EN-CA
+OED
+
+
+Day 4
+
+
+1) I translate pretty easily today. As I always check everything, I discover that «Pater noster, qui in cælum est» doesn’t seem to the canonical wording for this prayer. Apparently it goes «qui es in caelis». I consider asking a colleague who can read and write Latin, but then I think that I tend to not correct mistakes by the author unless the correction is necessary for some particular reason (coherence of the whole work or any other circumstance that requires such intervention). So, I decide to leave it as it is.
+When I get to Kreutzer, I see that Enciclopèdia Catalana has Kreuzer in the text of one of its articles and go for that. Had the context not have been enough to understand what it was (a coin), I might have considered changing it to ‘ral’ (and old term for a coin of royal origin / an old coin widely used in Europe), but I don’t think it’s necessary to ensure comprehension as the meaning is pretty clear. Keeping Kreuzer I also make sure I contribute to that ‘exotic taste’ in Peter’s speech that I tried to preserve at the beginning, when father and son used those archaic pronouns and verbs.
+I get stuck again with the ‘better man than’. I ask a peer translator sitting next to me. We seem to get to the conclusion that going literal will be my best option to keep all the connotations. So, I go for that, though I’m not totally convinced. Being the last sentence of the story, it's a very important part of the work and I know I'll try to rework that in my revisions.
+Once the translation finished, I proceed to the first revision. As I work with Trados, I now have all the segments alined, so I keep working still pretty close to the original.
+I perform several changes:
+vindreu amb mi  a tallar fusta --> m’acompanyareu a tallar fusta (more concise)
+¿Què? ¿Diumenge, Antone? --> I ara! ¿Diumenge... (more suitable expression for oral speech which conveys just as well the exclamation/surprise of the speaker)
+Estirar les vores del gorro per tapar-se el front --> calar-se el gorro fins a les celles (more concise and genuine way of saying it in Catalan, though I still don't quite like the 'tapar-se el front' bit. Might rework that in final revision)
+Mean: I had translated it rather automatically as ‘mesquí’, but now I reconsider, as the stress could be on the fact that he is stingy or thrifty, as the story says, or on the fact that he is not nice to the girls (he works them too hard). I will probably keep ‘mesquí’ anyway, as that word in Catalan also has the meaning of stingy with material things and of a morally stingy person (severe, not indulgent).
+Camp --> sembrat
+During this process, I look often through the window and consider possibilities, and repeat the sentences in my head until I make a decision.
+I get stuck with ‘pawn’, which I had translated as ‘empenyorar’: I don’t know whether he would go to a shop/dealer/saloon to pawn his hat or coat in exchange of the whisky, or to deposit hat/coat with a pawnbroker in exchange of money to buy whisky (bottle or by the glass?). I feel I need to clarify all these ambiguities to translate properly, but I’ll have to do without, as I can’t seem to find any conclusive piece of information to help me. I’ll go as ambiguous as possible, but I’ll have to say “a sip of whisky”, as to me “a canvi de whisky” sounds rather incomplete. Won’t say ‘bottle’ or ‘glass’ because these would be real possibilities. ‘A sip' (one single sip) seems impossible (only a glass will have more than one sip) and, so, it works well as a synecdoche, contributing to the ambiguity or rather lack of definition).
+
+
+Great theater of Prague: I had translated as opera house/opera theater, but after some research (https://www.prague.fm/theatres/) I eventually come to the conclusion that, judging by the dates, it must have been the Estates Theater. I’ll not take the risk of translateing as “Teatre Estatal” or something like that, as I can’t be sure and it’s anyway irrelevant, but now I feel it’s not right to circumscribe the stage to only opera/music performances, as according to its webpage (and Peter's story itself) there are “Opera, Drama and Ballet ensembles” performing there. A Catalan equivalent would be the Gran Teatre del Liceu, in Barcelona, and it seems to me that going strictly literal is my best option, not only because now I'm sure it's accurate, but also because it will ring a bell amongst my readers when they read “Gran Teatre de" (such a long way to just go back to a literal translation!!). What I will do is use capital letters  for Gran Teatre.
+During the revision process, I change the order of several clauses, particularly “if” and “when” clauses, which I sometimes try to leave as they are in English but which I usually end up reorganising to better suit the typical word/clause order in Catalan. Otherwise it sounds awkward (‘He was in the orchestra when Rachel played' becomes ‘Quan hi va actuar..., ell...'). On the contrary, I find that this one: 'he thought he would like to die too, if he could touch her arm once, and have her stab him so.’, I had already reorganised while doing the first draft of the translation: “pensava que, si li pogués tocar el braç una sola vegada i que ella l’apunyalés, a ell també li agradaria morir-se”.
+Problem to solve “He sat down on the dirt floor, and leaned back against the dirt wall”, as in Catalan dirt and floor are the same word, and so, if I need to make clear that the floor is of the same material as the wall, I’ll need to do some kind of juggling. I realised yesterday when translating the first draft, tried an option and left it for today. Today I don’t seem to find anything any better than yesterday... Will see in the final revision.
+I run my hand quickly over the table several times to evoque a solution for the wind sweeping the snow, but nothig really comes to improve the two possible solutions I already have. 
+I proceed to cleanig up the text and I'm left with my clean text ready for the final revision tomorrow.
+
+
+2) OED
+Thesaurus CA 
+Diec (Catalan Language dictionary)
+Google web searches, particulary for Kreutzer and the great theater in Prague.
+
+
+Day 5
+
+
+1) Start final revision, though in this case might only be the penultimate revision. It’s short enough and I suspect I’ll still have things to think about. Generally I'll do these minimum of two revisions, and I’ll leave passages highlighted to review a third time where I’m still not satisfied or where I’ve made many changes in the second revision. I sometimes do a third complete revision when I have the time and the work is complex enough.
+I feel that in theoretical terms my solution for the archaic pronouns/verbs translates quite well the orginal, but it’s true that it creates a strangeness in my text that I don’t quite like. If the purpose was to tell the reader that these two characters spoke differently (whether it was another language or badly spoken English), I somehow feel I would have preferred another literary device. However, I find it as striking in English as I find it in Catalan, and that was the author’s choice; so, as I said at the beginning, I’ll consider it a plausible solution which translates both the strangeness and the achaicness.
+I perform some changes rather automatically:
+--Me fan falta diners --> haig de menester diners (sounds older/more remote to present-day reader, in the line of those archaic pronouns)
+--que s’estimava més tocar el violí que no pas llaurar --> que s’estimava més tocar el violí que fer anar l’arada (rythm, symmetry of clauses)
+“Not while I live”: I reconsider my decision to not repeat exactly the same sentence. For some reason, I find it very artificial in Catalan to repeat exactly certain sentences. I test my solution in my head and then test the solution with both sentences the same, and confirm I’d rather leave it as it is: two slightly different sentences.
+Still reconsider ‘mesquí’ (mean), as, now, under a broader view on the whole thing, I have a feeling that in the context the meaning is closer to “colloquial (originally U.S.). Of a person, a person's actions, etc.: disobliging, uncooperative; unpleasant, unkind; vicious, cruel" (OED), than to “Miserly, stingy, parsimonious; not generous or liberal” (OED). I’ll go for ‘cruel’. In fact, once the decision made I ask ChatGPT and it also stresses the “cruel, unkind, or harsh” aspect rather that the “stingy or selfish”. So, that’s me.
+I reconsider “havien arribat a aquesta contrada que...” and wonder if I’m properly conveying the meaning of this 'they had come HERE'. ‘Arribar' implicitly means 'here’, and then I have added ‘aquesta’, which seems a fairly good deictic in replacement of ‘here’. Yes, that’ll do.
+I reconsider ‘desig’ (hunger), trying to find something a bit more desperate than 'desire/desig', but 'desfici' seems to go even too far. I’ll settle for ‘desig’, as ‘desfici’ would be too strong.
+Reconsider ‘the fire was low’ (hi havia poc foc) and ask the colleague sitting next to me what is it that we say when after some hours of having the fire burning without adding more wood you start to get cold because... well, because you haven’t added any more wood, because the fire...  (I never say any words exactly describing what I want to find out in order not to influence or determine the answer. None of the options that come up with our brainstorm seems good enough. I’ll say “quedava poc foc”, which gives the idea and I know for sure is used at least when you are making a barbeque in reference to the embers: “no queda prou brasa per...”
+Foolish: I reconsider my solution. Sounds slightly not suited to the context. Just slightly. I change ‘cap buit’ to ‘cap de pardals’, which seems to be more on the line of the ‘absent minded’ idea expressed before about him.
+I get stuck again with the dirt floor and the dirt wall. Can't find the way, really. I consider "Es va asseure arran de paret, les cuixes tocant-li la terra i l’esquena repenjada a la terra”, but it really sounds awkward. I’ll go for something more natural which inevitably looses the parallel and symmetry in the original. Well...
+I swoosh my hand again over the table for the wind on the snow. I ask my colleague. He seems to like the litteral translation of “sweep”, but that, together with the screaming, in Catalan gives me a strange kind of sentence (I think the problem is rather syntax). I rework the whole thing: 'screaming' will be placed at the end not to disturb the main clause so much... Gerunds in Catalan don’t work in as many contexts or have so many uses as they do in English. You can only use them sparingly. I’m not completely satified with the solution, but it does the trick, really.
+
+
+I proceed to a final read, as I realise I’ve still reconsidered and changed quite a few things.
+I read that Antone talks about cutting wood (fusta), and I realise it must have been burning wood, not timber, so I’ll do ‘llenya’ instead of ‘fusta’. My mistake. Strangely, enough I check Peter’s complaint further down the text and there I had said he didn’t want to cut ‘llenya’ from the very beginning. 
+I perform certain changes:
+--Donava més rendiment --> feia més torna (much more genuine and better in terms of register)
+--Toc especial --> do 
+I had been uncomfortable with this ever since the beginning. Had considered several options and had gone for 'toc especial'. However, under the broader view I get reading the whole thing at once, I realise that I would happily go for 'do' (gift): he had a gift. I look ‘touch’ up again in the OED and find: Skill at playing an instrument, now esp. a keyboard instrument; manner of striking the keys, plucking the strings, etc.; style, technique.). So, I definitely (and very happily) change it to ‘do’. Now it works!
+--deia parlant la música de Chopin --> recitava música de Chopin (much more elegant and concise, and even easier to understand)
+--l’hi deixaria fer --> s’hi avindria (more genuine and concise)
+--de manera que el van enterrar en un caixó... --> i el van enterrar en un caixó (needed it to run smoother, faster, lighter, to preserve the harshness of what’s being said)
+As I final remark, I’d like to say that I’ve probably spent a bit longer translating and reviewing this piece than I would have spent for an ordinary project, but mostly because in this case I tried to take notes of everything I did in order not to forget anything later on, when I wrote the diary. I’ve spent longer but I haven't done more than I would generally do for any other piece of work.
+
+
+
+
+2) Thesaurus CA
+DIEC: Catalan monolingual dictionary
+OED
+ChatGPT

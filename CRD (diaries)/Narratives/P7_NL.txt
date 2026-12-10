@@ -1,0 +1,85 @@
+﻿P7
+
+
+1. Description of the process
+Describe in detail your translation process for today, focusing specifically on your creative approach. Aim to be thorough and descriptive, even if the explanations do not seem perfectly coherent. Feel free to include excerpts from the translation to illustrate any challenges you encountered while working. Provide as many details as possible about these issues. Additionally, mention any specific actions you took during the process, such as speaking aloud, visualizing images, performing certain actions, or contemplating aspects of the target culture. Include as much information as you can (in English).
+
+
+2. List of tools and consultancy you did today
+Explain the tools that you have used for your work today. Include them in order of priority. Be as descriptive as possible of each tool, which one you use and for what purpose (if not obvious). You can include as many as you like.
+If you have consulted someone about a translation you can include their role (do not specify their name), for example: an English translator, a specialist or friend and family.
+
+
+Day 1
+
+
+1) For this first day of the translation project, I focussed on engaging with the source text. I read it in its entirety, did some research on its origins and the author and thought about the characters. I did a little bit of research on archaich Dutch and tried to find some parallel texts that felt like they had a similar tone of voice and read some parts of them, although I stopped quite early in this research as I desired to cover some ground on the actual translation. I already used some synonym dictionaries and expect to do so more often on this project. I used a regular dictionary as well, but I also let the tranlsation flow from my fingers, so I can edit it more thoroughly in a later stage of this project, because I wanted to see if I could bring about this sort of natural feel in regards to the archaic language. I know for a fact that I have not yet found the author's voice in Dutch and there are some doubts to the decisions I have made so far, like how much freedom I can allow myself to take when it comes to word/phrase order and punctuation. I felt my focus slipping, so I decided to stop for the day, even though I was halfway through a paragraph (where I usually like to end on a more "logical" point of a text). I look forward to continuing tomorrow with a fresh mind.
+
+
+2) I used Google (research on source text, archaic language, theatre in Prague), Van Dale EN-DU dictionary (specific terms), Wikipedia (description of a violin + its parts), context.reverso (inspiration for the translation of a few standard phrases), chatGPT (regarding the meanings of corn being tended and wheat yielding more)
+
+
+Day 2
+
+
+1) Today I worked on the translation on the train, since I managed to get a seat in the silent section. I was really focussed on finalizing the first draft of my translation, although I had to finish the last 200 words or so at home, so I had a short 15 minute walking break in between to clear my mind. Finishing the draft went smoothly, since I do not experience any stress in this phase when it comes down to the quality, at least not so much. There are some minor parts of the translation that I skipped, because I want to have the time and space to do more of a deepdive in search for a proper translation. For exmaple: the terminology used when Peter's time at the theater is described (master, stage box, the smoking gas jets down below the footlights) but I have also not yet decided on what translation I will use for the Evil One. My plan is to look into some bible tranlsations ins earch for a proper Dutch term. There is also the case of the dirt floor and dirt wall, where a translation into Dutch immediately feels very forced (including the dirt part), so I left that open as well, as well as the cobs that he decides to not trhow on the fire. I look forward to doing the desired research, but did not feel in the right mood for that today. I will also need to enquire with a medical specialist to find out what could be meant with Peter suffering a 'stroke of paralysis', to check if my interpretation is correct.
+
+
+With short projects like these, I tend to focus more on the editing part, which will start tomorrow. I look forward to coming back to the first part of my translation and see how my thoughts have changed on the choices that I made.
+
+
+2) I have used the Van Dale dictionary (EN-DU) to look up specific words, I used a collocations dictionary to look for verbs to use to express a screaming wind, I used the Merriam Webster and Oxford dictionaries to look up definitions of thrifty, because this was a new word for me and it feels like I have to use a specific word because it shows up in the ending sentences. I googled some weapon terminology to make sure I selected the proper terms for 'load', 'muzzle' and 'press the trigger'
+
+
+Day 3
+
+
+1) Today I used my time to translate the last words/phrases/sentences that I had previously left untranslated because they required some more indepth research. It was my goal to have a translation for everything after today's session, so these small parts were my main focus and I ignored the overall translation that I had already made.
+
+
+I used chatGPT as a starting point for some of the research I did today, like finding out what a ‘sod stable’ is, and using the answers I received as a starting point for some google searches that I did. I found out it is a stable made out of grass sods, a building technique that was very common in the Midwest around the late 1800s. I found several sources that confirmed that sods were also used in the Netherlands around the same time, mainly in Friesland, and that’s how I found confirmation for a Dutch translation of the term, zodenstal. 
+
+
+Another aspect I checked was the Latin phrase that Peter utters, “Pater noster, qui in cælum est”. I found out he actually says the phrase wrong, but since he admits his Latin is ‘broken’, I did not correct the utterance to proper Latin. 
+
+
+I googled to find out about Dutch terminology for symphonies/orchestras, that’s how I found out that the translation for master is concertmeester, and also what the environment looks like that Peter finds himself in while watching the French singer.
+
+
+My plan is to take the weekend off to let the translation 'simmer' in my mind and to read it with a fresh pair of glasses come Monday.
+
+
+2) I spend the most of today's session googling details of the source text in order to fully understand it, and in turn, Google led me to a plethora of web pages that I scoured for the information gaps that I needed to fill in. Sometimes I used chatGPT as a starting point, when google left me without asnwers in the first place, after which I understood better which terms to use to find information about what I specifically needed (as I explained in the previous section of this diary). I used my monolingual diary (Koenen) to doublecheck some terms in Dutch, and also my DU-EN dictionary to doucle check again some of my choices.
+
+
+I also met with some other translators for a literary translation event last evening and inquired them about working with texts that are very old, since I usually translate contemporary literature. They gave me some tips as to vocabulary, sentence structure and what kind of parallel texts to look out for, which was very helpful.
+
+
+Day 4
+
+
+1) Today I took the time to read my translation aloud, in order to find out at what points it isn’t yet as smooth or natural sounding as desired. I made the decision to add something to the text, at the part where Peter explains his past at the theater in Prague. There is an in-between sentence about his ability to bow/plow; the next sentence picks up where it was left before the bow/plow line, but sounded a bit confusing without inserting the fact that it was *the theater* where he saw all those great singers, so that’s what I did.
+
+
+Another part where I stumbled over my words is the part where he mentions the woman singing Chopin. In English, the words ‘it seemed to him that she must be talking the music of Chopin’ are used to express him not literally understanding what she said, but experiencing it nonetheless. I was looking for a translation that carried across this notion. My first draft had a translation that included a conjugation of ‘praten’, quite literal. But while reading this aloud, it sounded quite weird, and it dawned on me that it is more natural in Dutch to speak of your ability to use a language with the verb ‘spreken’, so I rearranged the sentence to properly include this. This sentence was a difficult one for another reason as well: using three different types of constructions to express ‘speaking/understanding a language’. See: He *did not know* French, and *could not understand a word* she said, but it seemed to him that she must be *talking* the music of Chopin. It was a bit of a puzzle to not repeat the same structure in Dutch three times, but look for alternative wordings so it doesn’t sound as lazy or boring.
+
+
+From the part of the story where Peter plays ‘Ave Maria’, I noticed a lot of consecutive sentences starting with He/Hij. While this is a common notion in English, in Dutch it is seen as a stylistic lapse called ‘anafoor’, sounding more monotone than in English. So I applied some inversions in this part of the story; rearrange the word order to avoid many consecutive hij’s.
+
+
+While reading my translation aloud, I stumbled upon another issue that I had meant to address in one of these diaries, namely the misspelling of the currency ‘kreuzer’ (in the story: ‘kreutzer’). It is not unheard of that German (loan)words gain a T in their transcription because of the pronunciation of the german Z, but it remains a mistake. I decided to correct this in my translation and change kreutzer to kreuzer, keeping the couleur locale, but in its correct form.
+
+
+At the end of the story, it is mentioned that the stiff body of Peter is buried in a pine box instead of a coffin. Unfortunately, the standard Dutch word coffin already contains the word for box (doods*kist*), so in Dutch appeared a repetition of the word ‘kist’ in this sentence. This affected the lexical variation of the target text, so I decided to change the pine box (grenen kist) to a ‘grenen bak’, which conjures a slightly different image, but a similar one nonetheless.
+
+
+2) I have used the Van Dale EN-DU dictionary to check some terms. I used an online allocations dictionary to search for words that are often used together. I used several online synonym dictionaries to look for alternatives for the translation of coffin/box.
+
+
+Day 5
+
+
+1) Today I did my final checks before handing in the translation. I started by reading aloud the source text in parts, and after each part my translation. I edited parts of the dialogue in the beginning, and also altered another sentence: I initially focused on Antone’s eyebrows in ‘low heavy brow’, but I instead changed this to his forehead, because it sounded like a more natural action to pull your cap over your forehead in Dutch. (...) ‘his wheat always yielded more than other men’s’ was initially translated to ‘zijn tarweproductie lag hoger dan die van andere mannen’, but on closer inspection I think this sounds too forced in Dutch, the including of specifically other *men*, so I changed it to the more neutral and natural sounding ‘anderen’ (= others). Lastly I editoud out some typos that I found.
+
+
+2) I did not use any tools today, except for asking a question to my friend that works with elderly in healthcare

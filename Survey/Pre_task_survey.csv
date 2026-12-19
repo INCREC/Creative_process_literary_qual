@@ -1,0 +1,91 @@
+StartDate,EndDate,Status,Progress,Duration..in.seconds.,Finished,RecordedDate,DistributionChannel,UserLanguage,Consent.form,Q6,Q5,Q4,Q7,Q8,Q10,Q9,Q9_5_TEXT,Q11,QID13,Q19_1,Q15,Q15_6_TEXT,Q14_1,Q14_2,Q14_3,Q14_4,Q14_5,Q14_6,Q14_6_TEXT,Q20,Q21_1,Q21_2,Q21_3,Q21_4,Q21_4_TEXT,Q22,Q15.1,Q16,Q17,Q17_9_TEXT
+Start Date,End Date,Status,Progress,Duration (in seconds),Finished,Recorded Date,Distribution Channel,User Language,"To start the survey, please, indicate if you give your consent to take part in the study.
+
+
+Please, note that the data collected will only be used by the researchers and it is anonymous. It will not be shared with ANY third parties.
+
+If you check EVERY checkbox, you are consenting to take part in the study.
+If you leave ANY checkbox unchecked, it means that you DO NOT consent to take part in the study and you will exit this survey.",Age,Gender,"Please, indicate your mother tongue(s)",Level of Education,"Could you specify the name of your degree or accreditation related to translation?
+For example, Master degree in Translation by the University of XYZ.",Could you specify your English level?,"Current position/job/activity
+You can select more than one. - Selected Choice","Current position/job/activity
+You can select more than one. - Other. Please, specify. - Text",Could you specify your professional experience as a translator overall in a number of years?,Could you specify your professional experience as a literary translator in a number of years?,"Thinking about all your translation projects (literary and non-literary) in a year, how many of them are literary translation projects? 
+
+Please, drag the slider to indicate the percentage value from 0% to 100%. - Percentage","Could you specify a number of novels you have translated to date?
+
+
+
+If you have translated a novel as part of a team (or other modality), specify this separately. - Selected Choice","Could you specify a number of novels you have translated to date?
+
+
+
+If you have translated a novel as part of a team (or other modality), specify this separately. - As part of a team. Please, specify - Text","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Online dictionaries","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Online encyclopaedias","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Search engines (e.g. Google search)","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Grammar checker (e.g. Grammarly)","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Time management apps","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Other","Please, specify how often you use the following general technology tools in your work as a literary translator?
+
+
+
+By 'general technology' we mean non translation-specific tools such as online dictionaries, search engines, grammar checkers etc. - Other - Text",How confident are you when using general technology tools?,"Please, specify how often you use the following translation technology tools in your work as a literary translator?
+
+
+
+By 'translation technology' we mean translation-specific tools such as Translation Memory systems, terminology management, Machine Translation etc. - Translation Memory systems","Please, specify how often you use the following translation technology tools in your work as a literary translator?
+
+
+
+By 'translation technology' we mean translation-specific tools such as Translation Memory systems, terminology management, Machine Translation etc. - Terminology management tools","Please, specify how often you use the following translation technology tools in your work as a literary translator?
+
+
+
+By 'translation technology' we mean translation-specific tools such as Translation Memory systems, terminology management, Machine Translation etc. - Machine Translation tools","Please, specify how often you use the following translation technology tools in your work as a literary translator?
+
+
+
+By 'translation technology' we mean translation-specific tools such as Translation Memory systems, terminology management, Machine Translation etc. - Other","Please, specify how often you use the following translation technology tools in your work as a literary translator?
+
+
+
+By 'translation technology' we mean translation-specific tools such as Translation Memory systems, terminology management, Machine Translation etc. - Other - Text",How confident are you when using translation technology tools?,"As a literary translator, have you post-edited machine translated texts?",Could you specify a number of years of experience in post-editing machine translated texts?,"Please, select the answer or answers that best represent your views on Machine Translation (MT) overall. Check all the options that apply. - Selected Choice","Please, select the answer or answers that best represent your views on Machine Translation (MT) overall. Check all the options that apply. - Other. Please, specify. - Text"
+2024-09-10 1:49:27,2024-09-10 2:21:52,0,100,1944,1,2024-09-10 2:21:52,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",4,1,Nederlands,6,"Master degree in Dutch Linguistics, Certificate in Literary Translation English-Dutch",5,3,,4,4,35,5,,5,3,3,1,1,1,none,4,1,1,2,1,None,2,2,,"5,8",
+2024-09-10 13:42:31,2024-09-10 13:55:01,0,100,749,1,2024-09-10 13:55:01,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",3,1,Dutch,6,Masters in Literary Translation ,6,3,,3,3,90,"5,6","I have translated 25+ books by myself, 6 with a co-translator, 1 as part of a group project with twelve other translators, and for one book I translated the extensive appendix of a historical non-fiction book that was translated by two other translators. ",2,4,5,1,2,4,"Synonym-websites + one specific website that has a useful overview of how the US school system compares to the Dutch school system, since I translate a lot of children's/YA books. ",4,1,1,2,1,Nothing else. ,4,2,,"1,5",
+2024-09-11 3:12:12,2024-09-11 3:40:38,0,100,1706,1,2024-09-11 3:40:39,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,1,Dutch,5,"Master degree in Portuguese language and literature, specialized in translation",5,3,,5,5,75,"5,6","I translated 12 novels from Portuguese, 5 from English (solo); 16 from English with a co-translator and 1 from English with two co-translators.",5,5,5,1,1,3,speech recognition software,4,1,1,2,1,,3,2,,"1,3",
+2024-09-11 12:27:40,2024-09-11 12:31:57,0,100,257,1,2024-09-11 12:31:58,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",3,2,"Catalan, Spanish, French",5,None,6,4,,3,3,1,1,,5,5,5,2,1,5,Music streaming apps (Spotify),5,1,5,2,1,,4,2,,"1,5",
+2024-09-12 2:51:56,2024-09-12 2:55:50,0,100,234,1,2024-09-12 2:55:51,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",4,2,Dutch,6,Master's degree in Literary and Cultural studies ,2,4,,4,4,91,"5,6",My usual co-translator is my father.,5,5,4,4,1,1,,2,1,1,2,1,,2,2,,"2,4",
+2024-09-12 4:00:28,2024-09-12 4:14:32,0,100,843,1,2024-09-12 4:14:33,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,2,Catalan,5,Llicenciatura en Traducció i Interpretació,1,3,,5,5,100,"5,6","Two cases at the start of my career.
+Two cases in the middle of it.
+One instance in which I had to let another translator render the last part of a book because of deadline trouble (and a broken leg).",5,5,5,1,1,5,email,4,1,1,1,1,None at all,,2,,"2,3,6,7",
+2024-09-12 5:40:15,2024-09-12 6:03:28,0,100,1392,1,2024-09-12 6:03:29,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,2,Dutch,5,no degree or accreditation related to translation,6,4,,5,5,100,"3,6","6 as part of a team, 2 on my own",5,5,5,1,1,1,,3,1,1,1,1,,,2,,"3,6,7",
+2024-09-13 0:27:27,2024-09-13 0:44:49,0,100,1041,1,2024-09-13 0:44:50,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",3,1,Catalan & Spanish,5,Bachelor's Degree in Translation and Interpreting ,5,5,English teacher & part time freelance translator.,4,4,100,3,,5,4,5,1,1,5,"Optimot: specific database on Catalan grammar, vocabulary, usage, etc.",4,1,1,1,1,,,2,,"2,3,4,9","I have only used MT for repetitive and formally constrained texts like contracts or company trainings, in that case it does save time but it also means you'll often not look for alternative options."
+2024-09-13 3:30:41,2024-09-13 3:40:04,0,100,562,1,2024-09-13 3:40:04,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,2,Catalan,3,Communication sciences,6,3,,3,3,80,5,,5,4,5,2,2,1,,4,2,2,2,1,,3,1,1,"1,4,6,8",
+2024-09-13 6:29:38,2024-09-13 6:38:42,0,100,543,1,2024-09-13 6:38:42,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",4,1,"Catalan, Spanish",6,Post-graduate diploma in literary translation,6,4,,5,5,95,5,,5,5,5,2,1,2,"Paper dictionaries, thesaurus, manuals",4,1,1,2,1,I can't think of anything else,3,1,1,"2,3,6,7,9","I generally dislike MT for literary translation, because it goes against and undermines the very act of translating. When it comes to post-editing, it is hard to argue that it saves time; it usually takes longer (and is much more badly paid) than translating from scratch."
+2024-09-13 10:07:28,2024-09-13 10:35:55,0,100,1706,1,2024-09-13 10:35:56,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,2,Catalan,6,Master degree in Catalan Philology ,5,3,,5,5,85,5,,5,2,5,2,1,4,Print dictionaries and other reference books. ,2,1,1,2,1,None,2,2,,"1,7,8,9",It depends a lot on the kind of job I'm doing. The more literay the less useful the Machine Translation is.
+2024-09-14 4:23:30,2024-09-14 4:34:14,0,100,643,1,2024-09-14 4:34:14,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",4,2,Dutch (Flemish),7,(no translation degree / MA in German and English Literature and Linguistics / MA in American Studies / PhD in German Literature,6,"4,5",Full time in education (high school and university level),4,4,85,"2,6",1 novel and 2 collections of short stories with a co-translator,5,4,5,5,5,5,"In my current work, I use generative AI as well (ChatGPT pro)",5,2,2,5,5,Generative AI for commenting on translations,5,1,2,"1,4,5,8,9","I feel MT often helps as a text to get away from, as I thoroughly enjoy revising translations. I spend a lot of time on the post-editing, but it helps me to get rid of the dreaded empty page. I also feel MT is good at ironing out sentence patterns that are too convoluted. I often have it present me different solutions, and it enables me to creatively combine solutions."
+2024-09-18 7:16:08,2024-09-18 7:28:14,0,100,726,1,2024-09-18 7:28:15,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",3,1,Dutch,5,"Bachelor's degree in European Languages and Cultures (focus on Linguistics, Translation, Spanish and English)",5,"4,5",Freelance editor part time,2,2,95,"3,6",2 stories in 2 separate books of story collections,5,3,5,5,1,1,-,4,1,1,2,1,-,3,2,,"1,3,5,6",
+2024-09-23 1:01:19,2024-09-23 1:15:52,0,100,873,1,2024-09-23 1:15:53,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,1,Catalan,6,Master Degree in French,6,3,,5,5,100,5,,5,5,5,5,1,5,"I cannot thing of anything else at the moment other than the consequence of using search engines, leading to other sources.",4,2,1,1,1,,1,2,,"1,2,3",
+2024-09-23 2:58:32,2024-09-23 3:22:13,0,100,1421,1,2024-09-23 3:22:14,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",5,1,Catalan,5,Bachelor's Degree in Translation and Interpreting ,6,3,,5,5,30,5,,5,4,5,5,1,5,Online style guides,4,1,1,1,1,Nothing to add,,2,,"2,3,6,7",
+2024-09-23 5:48:17,2024-09-23 6:03:57,0,100,940,1,2024-09-23 6:03:58,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",3,4,Dutch,5,Research master degree in Literary Translation,5,3,,3,3,80,"3,6","3 non-fiction books alone, 2 non-fiction books as part of a team and 2 novels as part of a team.",5,4,5,5,2,1,,4,2,1,3,2,CaféTran,3,2,,"1,2,3,4,7,8",
+2024-09-24 7:44:57,2024-09-24 8:08:32,0,100,1414,1,2024-09-24 8:08:33,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,1,Dutch,7,Master degree English language and literature,6,3,,5,5,91,"5,6",5,5,2,5,5,1,2,Deep L,4,1,1,2,1,,2,2,,"2,3,5",
+2024-09-27 5:16:49,2024-09-27 5:30:14,0,100,804,1,2024-09-27 5:30:14,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",6,2,Catalan,6,Spanish Philology,6,4,,4,3,45,"5,6",2,5,4,5,2,1,2,"Specialised dictionaries/encyclopaedias/guides (religions, mythology, birds, trees, etc.) ",4,2,2,2,1,I don't know what else,2,1,1,"1,2,3,4,6,7,8",
+2024-10-07 8:47:49,2024-10-07 8:59:23,0,100,693,1,2024-10-07 8:59:23,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",5,1,Dutch,5,Master of Arts in Romance Philology and Literature,6,3,,4,4,90,5,,5,5,5,2,1,5,Synonym lists,3,2,1,2,1,None,1,2,,"3,5,7",
+2024-10-11 0:44:07,2024-10-11 1:12:15,0,100,1687,1,2024-10-11 1:12:15,anonymous,EN,"1,2,3,4,5,6,7,8,9,10,11",5,1,Catalan,6,Degree in Translation and Interpreting and Postgraduate Degree in Proofreading and Linguistic Advisory Services ,6,3,,5,4,85,5,,5,5,5,1,1,2,"When confronted to a problem, I sometimes ask questions to ChatGTP. I usually get an answer which gives me hints to investigate and find a final solution.  ",5,5,3,1,1,No,5,2,,"2,9","Not that I have ever used it, but I always think there is a clear risk of accomodating to the machine's version and ending up with an insipid translation, not to mention possible mistakes. "
